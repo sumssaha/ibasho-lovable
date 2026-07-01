@@ -4,10 +4,26 @@ import installation from "@/assets/process-installation.jpg";
 import followup from "@/assets/process-followup.jpg";
 
 const steps = [
-  { img: assessment, alt: "Expert auditing an Indian senior's bedroom", title: "On-site home safety audit" },
-  { img: recommendations, alt: "Home safety plan on a table", title: "Personalised safety plan" },
-  { img: installation, alt: "Installer fitting a grab bar", title: "Professional installation in 3 days" },
-  { img: followup, alt: "Elderly woman with her caretaker", title: "Comfort follow-up visit" },
+  {
+    img: assessment,
+    alt: "Expert auditing an Indian senior's bedroom",
+    title: "On-site home safety audit",
+  },
+  {
+    img: recommendations,
+    alt: "Home safety plan on a table",
+    title: "Personalised safety plan",
+  },
+  {
+    img: installation,
+    alt: "Installer fitting a grab bar",
+    title: "Professional installation in 3 days",
+  },
+  {
+    img: followup,
+    alt: "Elderly woman with her caretaker",
+    title: "Comfort follow-up visit",
+  },
 ];
 
 export function Process() {
@@ -43,7 +59,9 @@ export function Process() {
                 </span>
               </div>
               <div className="p-5">
-                <h3 className="text-base font-semibold leading-snug">{s.title}</h3>
+                <h3 className="text-base font-semibold leading-snug">
+                  {s.title}
+                </h3>
               </div>
             </li>
           ))}

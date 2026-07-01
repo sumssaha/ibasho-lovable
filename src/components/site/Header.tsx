@@ -37,7 +37,7 @@ export function Header({
           {showSOS && (
             <Link
               to="/urgency"
-              className="hidden items-center gap-1.5 rounded-full border border-destructive/40 bg-destructive/5 px-3 py-2 text-xs font-semibold text-destructive transition-colors hover:bg-destructive/10 sm:inline-flex"
+              className="inline-flex items-center gap-1.5 rounded-full border border-destructive/40 bg-destructive/5 px-3 py-2 text-xs font-semibold text-destructive transition-colors hover:bg-destructive/10"
             >
               <AlertTriangle className="h-3.5 w-3.5" />
               Parent fell recently?

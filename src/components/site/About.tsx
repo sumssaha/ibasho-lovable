@@ -31,8 +31,8 @@ export function About() {
           </p>
           <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
             When your parent has a fall — or shows high fall risk — we become
-            your on-the-ground team to ensure their home is safe and they
-            regain their independence.
+            your on-the-ground team to ensure their home is safe and they regain
+            their independence.
           </p>
         </div>
       </div>

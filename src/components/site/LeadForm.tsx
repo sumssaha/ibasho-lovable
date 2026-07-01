@@ -5,7 +5,11 @@ type Situation = "recent" | "near-miss" | "preventive";
 
 const situations: { value: Situation; label: string }[] = [
   { value: "recent", label: "My parent had a recent fall" },
-  { value: "near-miss", label: "My parent had a near miss / doctor suggested home safety modifications" },
+  {
+    value: "near-miss",
+    label:
+      "My parent had a near miss / doctor suggested home safety modifications",
+  },
   { value: "preventive", label: "I am taking preventive measures" },
 ];
 
@@ -69,7 +73,9 @@ export function LeadForm() {
               />
             </label>
             <label className="flex flex-col gap-1.5">
-              <span className="text-sm font-medium">WhatsApp no. (with country code)</span>
+              <span className="text-sm font-medium">
+                WhatsApp no. (with country code)
+              </span>
               <input
                 required
                 type="tel"
@@ -79,7 +85,10 @@ export function LeadForm() {
             </label>
             <label className="flex flex-col gap-1.5">
               <span className="text-sm font-medium">
-                Email <span className="text-muted-foreground font-normal">(optional)</span>
+                Email{" "}
+                <span className="text-muted-foreground font-normal">
+                  (optional)
+                </span>
               </span>
               <input
                 type="email"
@@ -87,7 +96,9 @@ export function LeadForm() {
               />
             </label>
             <label className="flex flex-col gap-1.5">
-              <span className="text-sm font-medium">Parent&apos;s city in India</span>
+              <span className="text-sm font-medium">
+                Parent&apos;s city in India
+              </span>
               <input
                 required
                 type="text"
@@ -97,7 +108,9 @@ export function LeadForm() {
           </div>
 
           <fieldset className="mt-6">
-            <legend className="text-sm font-medium">What is your current situation?</legend>
+            <legend className="text-sm font-medium">
+              What is your current situation?
+            </legend>
             <div className="mt-3 space-y-2">
               {situations.map((s) => (
                 <label

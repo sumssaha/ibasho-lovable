@@ -13,15 +13,17 @@ export function HomeHero() {
           <h1 className="mt-5 font-display text-4xl font-bold leading-[1.1] tracking-tight sm:text-5xl lg:text-6xl">
             Keep your parents{" "}
             <span className="relative inline-block">
-              <span className="relative z-10 text-primary">independent &amp; safe</span>
+              <span className="relative z-10 text-primary">
+                independent &amp; safe
+              </span>
               <span className="absolute inset-x-0 bottom-1 -z-0 h-3 bg-accent/40" />
             </span>{" "}
             at home.
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground">
-            Ibasho is India&apos;s first professional home safety service
-            built to prevent elderly falls — so you can stop worrying from
-            across the world.
+            Ibasho is India&apos;s first professional home safety service built
+            to prevent elderly falls — so you can stop worrying from across the
+            world.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <a
@@ -38,7 +40,6 @@ export function HomeHero() {
               See how it works
             </a>
           </div>
-
         </div>
 
         <div className="relative lg:col-span-6">

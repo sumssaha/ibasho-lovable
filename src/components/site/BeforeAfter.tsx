@@ -100,11 +100,7 @@ export function BeforeAfter() {
               key={s.id}
               className="grid items-center gap-10 lg:grid-cols-2"
             >
-              <div
-                className={`relative ${
-                  idx % 2 === 1 ? "lg:order-2" : ""
-                }`}
-              >
+              <div className={`relative ${idx % 2 === 1 ? "lg:order-2" : ""}`}>
                 <div className="overflow-hidden rounded-3xl border border-border/60 shadow-xl">
                   <img
                     src={s.image}
@@ -133,7 +129,10 @@ export function BeforeAfter() {
                     </div>
                     <ul className="mt-3 space-y-2">
                       {s.before.map((b, i) => (
-                        <li key={b} className="flex gap-2 text-sm text-foreground">
+                        <li
+                          key={b}
+                          className="flex gap-2 text-sm text-foreground"
+                        >
                           <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-destructive/20 text-[10px] font-bold text-destructive">
                             {i + 1}
                           </span>
@@ -148,7 +147,10 @@ export function BeforeAfter() {
                     </div>
                     <ul className="mt-3 space-y-2">
                       {s.after.map((a, i) => (
-                        <li key={a} className="flex gap-2 text-sm text-foreground">
+                        <li
+                          key={a}
+                          className="flex gap-2 text-sm text-foreground"
+                        >
                           <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary/20 text-[10px] font-bold text-primary">
                             {i + 1}
                           </span>

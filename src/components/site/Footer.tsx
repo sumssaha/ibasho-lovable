@@ -14,10 +14,10 @@ export function Footer() {
             </h3>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">
               Ibasho is India&apos;s first professional home safety service
-              designed for NRI and remote Indian families. When your parent
-              has a fall — or shows high fall risk — we become your
-              on-the-ground team to ensure their home is safe and they regain
-              their independence.
+              designed for NRI and remote Indian families. When your parent has
+              a fall — or shows high fall risk — we become your on-the-ground
+              team to ensure their home is safe and they regain their
+              independence.
             </p>
           </div>
           <div className="flex flex-col items-start gap-3 lg:items-end">

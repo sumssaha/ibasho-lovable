@@ -7,15 +7,36 @@ import hazards from "@/assets/cover-hazards.jpg";
 import labeling from "@/assets/cover-labeling.jpg";
 
 const items = [
-  { img: bathroom, alt: "Safer modified Indian bathroom", title: "Fall-proofing the bathroom" },
-  { img: livingroom, alt: "Safe Indian living room", title: "Fall-proofing the living room" },
-  { img: kitchen, alt: "Safe Indian kitchen", title: "Fall-proofing & safety in the kitchen" },
-  { img: lighting, alt: "Warm hallway floor lighting", title: "Improving lighting" },
-  { img: hazards, alt: "Clear safe pathway", title: "Removing hazards for safe movement" },
+  {
+    img: bathroom,
+    alt: "Safer modified Indian bathroom",
+    title: "Fall-proofing the bathroom",
+  },
+  {
+    img: livingroom,
+    alt: "Safe Indian living room",
+    title: "Fall-proofing the living room",
+  },
+  {
+    img: kitchen,
+    alt: "Safe Indian kitchen",
+    title: "Fall-proofing & safety in the kitchen",
+  },
+  {
+    img: lighting,
+    alt: "Warm hallway floor lighting",
+    title: "Improving lighting",
+  },
+  {
+    img: hazards,
+    alt: "Clear safe pathway",
+    title: "Removing hazards for safe movement",
+  },
   {
     img: labeling,
     alt: "Colour-coded way-finding and anti-scalding tap",
-    title: "Specific needs: For ex — colour coded way-finding, anti-scalding technology",
+    title:
+      "Specific needs: For ex — colour coded way-finding, anti-scalding technology",
   },
 ];
 

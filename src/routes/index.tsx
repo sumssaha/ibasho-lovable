@@ -16,13 +16,19 @@ import { Footer } from "@/components/site/Footer";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Ibasho — Home safety modifications to prevent elderly falls in India" },
+      {
+        title:
+          "Ibasho — Home safety modifications to prevent elderly falls in India",
+      },
       {
         name: "description",
         content:
           "India's first professional home safety service for elderly fall prevention. Free fall risk calculator, 50+ point audit, certified products. Built for NRI families.",
       },
-      { property: "og:title", content: "Ibasho — Keep your parents independent at home" },
+      {
+        property: "og:title",
+        content: "Ibasho — Keep your parents independent at home",
+      },
       {
         property: "og:description",
         content:

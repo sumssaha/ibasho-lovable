@@ -9,7 +9,10 @@ import {
   ShieldCheck,
 } from "lucide-react";
 
-const features: { text: string; highlights: { word: string; tone: "primary" | "accent" | "destructive" }[] }[] = [
+const features: {
+  text: string;
+  highlights: { word: string; tone: "primary" | "accent" | "destructive" }[];
+}[] = [
   {
     text: "Bathroom safety: grab bars, floor coating, toilet support, hazard removal",
     highlights: [
@@ -40,7 +43,10 @@ const features: { text: string; highlights: { word: string; tone: "primary" | "a
 ];
 
 const included = [
-  { icon: ClipboardList, text: "Professional safety assessment (worth ₹15,000)" },
+  {
+    icon: ClipboardList,
+    text: "Professional safety assessment (worth ₹15,000)",
+  },
   { icon: Package, text: "All products & materials" },
   { icon: Wrench, text: "Installation as per global safety guidelines" },
   { icon: BookOpen, text: "Comfort Living Guide — Ibasho's special guide" },
@@ -50,16 +56,24 @@ const included = [
 
 function toneClass(tone: "primary" | "accent" | "destructive") {
   if (tone === "primary") return "text-primary";
-  if (tone === "accent") return "text-accent-foreground bg-accent/30 px-1 rounded";
+  if (tone === "accent")
+    return "text-accent-foreground bg-accent/30 px-1 rounded";
   return "text-destructive";
 }
 
-function renderHighlighted(text: string, highlights: { word: string; tone: "primary" | "accent" | "destructive" }[]) {
+function renderHighlighted(
+  text: string,
+  highlights: { word: string; tone: "primary" | "accent" | "destructive" }[],
+) {
   if (highlights.length === 0) return text;
   // Build regex matching any highlight word
   const pattern = new RegExp(
-    "(" + highlights.map((h) => h.word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")",
-    "g"
+    "(" +
+      highlights
+        .map((h) => h.word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
+        .join("|") +
+      ")",
+    "g",
   );
   const parts = text.split(pattern);
   return parts.map((p, i) => {
@@ -97,8 +111,7 @@ export function Pricing() {
             ₹50,000
           </p>
           <p className="mt-4 text-sm text-muted-foreground">
-            Best for: parents over 70, preventive measures, comfortable
-            living.
+            Best for: parents over 70, preventive measures, comfortable living.
           </p>
           <a
             href="#contact"
