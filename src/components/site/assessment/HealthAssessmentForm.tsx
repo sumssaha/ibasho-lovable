@@ -23,7 +23,7 @@ import type { AssessmentData } from "./api";
    Zod Schemas (ported verbatim)
 ------------------------------*/
 export const schema = z.object({
-  ageGroup: z.enum(["lt70", "70_80", "80_90", "gt90"], {
+  ageGroup: z.enum(["lt60", "60_69", "70_80", "gt80"], {
     message: "This field is required",
   }),
   activityLevel: z.enum(["active", "mostly_indoors", "uses_walker"], {
@@ -40,6 +40,7 @@ export const schema = z.object({
         "parkisons_disease",
         "stroke_history",
         "heart_issues",
+        "frequent_urination",
         "none",
       ]),
     )
@@ -102,6 +103,11 @@ const healthConditionOptions: {
     label: "Heart or blood pressure issues",
     subText: "Heart disease, arrhythmia, or uncontrolled blood pressure",
     value: "heart_issues",
+  },
+  {
+    label: "Frequent Night Urination",
+    subText: "Waking up one or more times during the night to urinate.",
+    value: "frequent_urination",
   },
   {
     label: "None of the above",
@@ -235,10 +241,10 @@ export default function HealthAssessmentForm({
                         <SelectValue placeholder="Select age group" />
                       </SelectTrigger>
                       <SelectContent>
-                        <SelectItem value="lt70">&lt; 70</SelectItem>
+                        <SelectItem value="lt60">&lt; 60</SelectItem>
+                        <SelectItem value="60_69">60 - 69</SelectItem>
                         <SelectItem value="70_80">70 - 80</SelectItem>
-                        <SelectItem value="80_90">80 - 90</SelectItem>
-                        <SelectItem value="gt90">90 +</SelectItem>
+                        <SelectItem value="gt80">80 +</SelectItem>
                       </SelectContent>
                     </Select>
                   )}
