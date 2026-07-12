@@ -1,5 +1,5 @@
 import { zodResolver } from "@hookform/resolvers/zod";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Info } from "lucide-react";
 import { Controller, FormProvider, useForm } from "react-hook-form";
 import * as z from "zod";
 
@@ -181,39 +181,45 @@ export default function RequestOtpForm({
             )}
 
             {contactType === "phone" && (
-              <Controller
-                control={form.control}
-                name="phone"
-                render={({ field, fieldState }) => (
-                  <FormItem className="space-y-2">
-                    <Label
-                      htmlFor="phone"
-                      className={`text-sm font-normal ${
-                        fieldState.error ? "text-destructive" : ""
-                      }`}
-                    >
-                      Phone Number <span className="text-destructive">*</span>
-                    </Label>
-                    <PhoneField
-                      countryCode={form.watch("countryCode") || "+91"}
-                      phone={field.value || ""}
-                      onCountryCodeChange={(code) =>
-                        form.setValue("countryCode", code, {
-                          shouldValidate: true,
-                        })
-                      }
-                      onPhoneChange={(val) => field.onChange(val)}
-                      onBlur={field.onBlur}
-                      invalid={!!fieldState.error}
-                    />
-                    {fieldState.error && (
-                      <p className="text-sm font-medium text-destructive">
-                        {fieldState.error.message}
-                      </p>
-                    )}
-                  </FormItem>
-                )}
-              />
+              <>
+                <Controller
+                  control={form.control}
+                  name="phone"
+                  render={({ field, fieldState }) => (
+                    <FormItem className="space-y-2">
+                      <Label
+                        htmlFor="phone"
+                        className={`text-sm font-normal ${
+                          fieldState.error ? "text-destructive" : ""
+                        }`}
+                      >
+                        Phone Number <span className="text-destructive">*</span>
+                      </Label>
+                      <PhoneField
+                        countryCode={form.watch("countryCode") || "+91"}
+                        phone={field.value || ""}
+                        onCountryCodeChange={(code) =>
+                          form.setValue("countryCode", code, {
+                            shouldValidate: true,
+                          })
+                        }
+                        onPhoneChange={(val) => field.onChange(val)}
+                        onBlur={field.onBlur}
+                        invalid={!!fieldState.error}
+                      />
+                      {fieldState.error && (
+                        <p className="text-sm font-medium text-destructive">
+                          {fieldState.error.message}
+                        </p>
+                      )}
+                    </FormItem>
+                  )}
+                />
+                <div className="flex items-center space-x-1">
+                  <Info />
+                  <small>For other countries, please use email option.</small>
+                </div>
+              </>
             )}
 
             <hr className="my-6" />

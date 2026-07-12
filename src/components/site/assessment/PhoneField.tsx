@@ -1,4 +1,8 @@
-import { PhoneInput } from "react-international-phone";
+import {
+  defaultCountries,
+  parseCountry,
+  PhoneInput,
+} from "react-international-phone";
 import "react-international-phone/style.css";
 
 // Wraps react-international-phone's PhoneInput but exposes the two values the
@@ -23,7 +27,10 @@ export function PhoneField({
   const dialCode = countryCode || "+91";
   // Recombine into the full value PhoneInput expects.
   const fullValue = phone ? `${dialCode}${phone}` : dialCode;
-
+  const countries = defaultCountries.filter((country) => {
+    const { iso2 } = parseCountry(country);
+    return ["in", "us"].includes(iso2);
+  });
   return (
     <PhoneInput
       defaultCountry="in"
@@ -41,6 +48,7 @@ export function PhoneField({
           : value.replace(/^\+/, "");
         onPhoneChange(subscriber.replace(/\D/g, ""));
       }}
+      countries={countries}
       inputProps={{ autoComplete: "tel", onBlur }}
       className={`flex h-10 w-full rounded-md border bg-background focus-within:border-ring focus-within:ring-[3px] focus-within:ring-ring/50 ${
         invalid ? "border-destructive" : "border-input"
